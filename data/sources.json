@@ -1,13 +1,12 @@
 {
  "actions": {
-  "actions": 16,
+  "actions": 14,
   "by_source": {
-   "itks": 2,
    "nvs": 2,
    "ztkv": 12
   },
   "from": "the blood transfusion institutes, the volunteer service of Novi Sad and the municipalities' own posts",
-  "read": "2026-12-31"
+  "read": "2027-01-01"
  },
  "announcements": {
   "announcements": 1530,
